@@ -4,10 +4,12 @@
 \alias{mortality_cleaner}
 \title{mortality data cleaning}
 \usage{
-mortality_cleaner(data)
+mortality_cleaner(data, var_name)
 }
 \arguments{
-\item{x}{name of dataset}
+\item{data}{name of dataset}
+
+\item{var_name}{new name of mortality variable}
 }
 \value{
 data
@@ -16,7 +18,7 @@ data
 a function that converts a data set into long format and performs data cleaning
 }
 \examples{
-mortality_cleaner(mortality_data)
+mortality_cleaner(mortality_data, "matmor")
 }
 \author{
 Ever Hughes

@@ -1,0 +1,25 @@
+Package: pivotWBever
+Type: Package
+Title: Cleans and Formats Mortality Data
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Ever", "Hughes",
+      email = "ever.hughes@mail.utoronto.ca",
+      role = c("aut", "cre")
+    )
+  )
+Description: Convert a World Bank dataset into long format and remove unnecessary variables.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.3
+Imports: 
+    dplyr,
+    here
+Depends: 
+    R (>= 3.5),
+    tidyverse
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

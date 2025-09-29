@@ -1,6 +1,6 @@
 #' @title mortality data cleaning
 #' @description a function that converts a data set into long format and performs data cleaning
-#' @param x name of dataset
+#' @param data name of dataset
 #' @returns data
 #' @author Ever Hughes
 #' @examples
